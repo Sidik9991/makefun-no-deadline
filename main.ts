@@ -66,6 +66,26 @@ const CANDIDATES: Candidate[] = [
     text: "The deadline was Friday; I delivered Monday, which is Friday in the calendar of a man who has not slept since Wednesday.",
     scores: [2, 1, 2, 2, 1],
   },
+  // Pass 2: 3 new challengers, judged against the same criteria.
+  {
+    // The deadline itself is the culprit: it moved, told no one, hid the
+    // update in spam. Personified-deadline angle; "blame the system" is a
+    // familiar genre, so freshness 1.
+    text: "I didn't miss the deadline — the deadline moved twice, told no one, and sent the update to my spam folder, where I found it just now.",
+    scores: [2, 2, 2, 2, 1],
+  },
+  {
+    // Flat bureaucratic voice: the printer outranks the speaker. Nice turn
+    // ("the printer has seniority"), but printer jokes are well-worn.
+    text: "I was on time, but the printer needed one more minute, and the printer has seniority, so I waited, and now we are both late.",
+    scores: [2, 2, 2, 2, 1],
+  },
+  {
+    // Two beats with concrete days (Tuesday/Friday); the only thing finished
+    // on time is the out-of-office reply. OOO jokes are a known genre.
+    text: "My out-of-office reply went out on Tuesday, my deadline was Friday, and my out-of-office reply is the only thing I finished on time.",
+    scores: [2, 2, 2, 2, 1],
+  },
 ];
 
 function total(c: Candidate): number {
